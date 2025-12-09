@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repair Mitra - Connecting Villages to Verified Repairs</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <nav>
+        <div class="main-nav flex">
+            <a href="#" class="company-logo">
+                <img src="images/logo.png" alt="Logo">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <ul class="flex">
+                    <li><a href="#Home" class="hover-links">Home</a></li>
+                    <li><a href="#Services" class="hover-links">Services</a></li>
+                    <li><a href="#Updates" class="hover-links">Updates</a></li>
+                    <li><a href="#About" class="hover-links">About</a></li>
+                </ul>
+            </div>
+            <a href="#" class="nav-toggle hover-links" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<div class="full-rotator">
+
+    <!-- Slide 1: HERO SECTION -->
+    <section class="slide active">
+        <div class="hero-content">
+            
+            <div class="hero-text">
+                <h1 data-translate="heroTitle">Connecting Villages to Verified Repairs</h1>
+
+                <div class="location-selector">
+                    <span class="location-icon"><img src="images/image.png" alt=""></span>
+                    <select>
+                        <option>Select Your Location*</option>
+                        <option>Village 1</option>
+                        <option>Village 2</option>
+                        <option>Village 3</option>
+                    </select>
+                </div>
+                <button class="get-started-btn" data-translate="getStarted">Get Started</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/mechanic.png" alt="Mechanic">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+        <div class="slide-box">
+            <h2>Verified Local Repair Experts</h2>
+            <p>Find trusted and verified repair technicians directly in your village.</p>
+        </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+        <div class="slide-box">
+            <h2>⚡ Fast & Simple Bookings</h2>
+            <p>Select your village → Pick a service → Get instant help.</p>
+        </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+        <div class="slide-box">
+            <h2>One-Stop Repair Solution</h2>
+            <p>Mechanic, Electrician, Plumbing & more — all in one place.</p>
+        </div>
+    </section>
+
+    <div class="rotator-dots"></div>
+
+</div>
+
+
+<section class="services">
+
+    <div class="services-header">
+        <span class="services-icon"><img src="images/servicesicon.png"></span>
+        <h2 data-translate="selectService">Select Service</h2>
+    </div>
+
+    <div class="services-slider">
+        <div class="services-track">
+
+            <div class="service-card">
+                <img src="images/mechanicscrew.png" class="service-img">
+                <p>Mechanic</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/plumber.png" class="service-img">
+                <p>Plumber</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/electrician.png" class="service-img">
+                <p>Electrician</p>
+            </div>
+
+            <div class="service-card">
+                <img src="images/otherservices.png" class="service-img">
+                <p>Other Service</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- Divider -->
+<div class="section-divider">
+    <div class="divider-content">
+        <div class="divider-line"></div>
+        <div class="divider-icon">✦</div>
+        <div class="divider-line"></div>
+    </div>
+</div>
+
+    <!-- Features Section -->
+<section class="features">
+    <div class="features-container">
+
+        <!-- Language Options -->
+<!-- Language Options Feature Card -->
+<div class="feature-card">
+    <h3 class="feature-title">
+        <span class="feature-icon"><img src="images/globe.png" alt=""></span>
+        Language options
+        <span class="arrow-icon">›</span>
+    </h3>
+
+    <div class="language-content">
+        <div class="language-selector">
+            <div class="language-display" onclick="toggleLanguageDropdown()">
+                <span id="selectedLanguage">हिंदी</span>
+                <span class="dropdown-arrow">▼</span>
+            </div>
+            
+            <div class="language-dropdown" id="languageDropdown">
+                <div class="language-option selected" onclick="changeLanguage('hi', 'हिंदी', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>हिंदी (Hindi)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('en', 'English', '🇬🇧')">
+                    <span class="language-flag">🇬🇧</span>
+                    <span>English</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('mr', 'मराठी', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>मराठी (Marathi)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('gu', 'ગુજરાતી', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>ગુજરાતી (Gujarati)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('pa', 'ਪੰਜਾਬੀ', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>ਪੰਜਾਬੀ (Punjabi)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('bn', 'বাংলা', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>বাংলা (Bengali)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('ta', 'தமிழ்', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>தமிழ் (Tamil)</span>
+                </div>
+                <div class="language-option" onclick="changeLanguage('te', 'తెలుగు', '🇮🇳')">
+                    <span class="language-flag">🇮🇳</span>
+                    <span>తెలుగు (Telugu)</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="language-bar"></div>
+    </div>
+</div>
+        <!-- Rating System -->
+        <div class="feature-card">
+            <h3 class="feature-title">
+                <span class="feature-icon">⭐</span>
+                Rating system
+            </h3>
+
+            <div class="rating-content">
+                <div class="rating-illustration">
+                    <img src="images/rating.png" alt="Rating Illustration">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Divider -->
+<div class="section-divider">
+    <div class="divider-content">
+        <div class="divider-line"></div>
+        <div class="divider-icon">✦</div>
+        <div class="divider-line"></div>
+    </div>
+</div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <div class="cta-text">
+                <h3>Are you a mechanic<br>or service provider?</h3>
+            </div>
+            <button class="join-btn">Join Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2024 RepairMitra. All rights reserved.
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
